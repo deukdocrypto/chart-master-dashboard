@@ -406,7 +406,7 @@ table.trades tbody tr:hover{background:rgba(255,255,255,.025)}
 <script>
 /*__DASHBOARD_DATA_START__*/
 window.__DASHBOARD_DATA__ = {
- "generated_at": "2026-12-18T18:04:37+09:00",
+ "generated_at": "2026-12-18T18:07:09+09:00",
  "timezone": "Asia/Seoul",
  "brand": "Chart master",
  "mode": "live",
@@ -415,16 +415,16 @@ window.__DASHBOARD_DATA__ = {
  "round_id": 1,
  "futures": {
   "starting_seed": 164.222471,
-  "realized_equity": 149.8468,
-  "equity": 136.7272,
-  "unrealized_pnl": -13.1196,
-  "cumulative_pnl_usdt": -27.4953,
-  "cumulative_return_pct": -16.74,
-  "realized_return_pct": -8.75,
-  "win_rate_pct": null,
+  "realized_equity": 147.8606,
+  "equity": 147.8606,
+  "unrealized_pnl": 0.0,
+  "cumulative_pnl_usdt": -16.3619,
+  "cumulative_return_pct": -9.96,
+  "realized_return_pct": -9.96,
+  "win_rate_pct": 0.0,
   "wins": 0,
-  "losses": 0,
-  "closed_count": 0,
+  "losses": 1,
+  "closed_count": 1,
   "curve": [
    {
     "t": "2026-12-18T13:44:00+09:00",
@@ -432,37 +432,40 @@ window.__DASHBOARD_DATA__ = {
     "label": "시드 시작"
    },
    {
-    "t": "2026-12-18T18:04:36+09:00",
-    "equity": 136.7272,
-    "label": "현재 (평가 포함)"
+    "t": "2026-12-18T18:06:15+09:00",
+    "equity": 133.7111,
+    "label": "XRP 롱 청산"
+   },
+   {
+    "t": "2026-12-18T18:07:08+09:00",
+    "equity": 147.8606,
+    "label": "현재"
    }
   ]
  },
- "open_positions": [
+ "open_positions": [],
+ "closed_trades": [
   {
+   "trade_id": "lv1797575116477",
+   "round_id": 1,
    "inst": "XRP-USDT-SWAP",
    "symbol": "XRP",
    "side": "long",
    "leverage": 12.0,
    "entry": 0.7626,
-   "mark": 0.7568,
+   "exit": 0.7562,
    "sl": 0.7562,
    "tp": 0.779,
-   "size_contracts": 22.62,
-   "coin_amount": 2262.0,
-   "margin_mode": "isolated",
-   "liq_price": 0.7023842644371514,
-   "pnl_usdt": -13.1196,
-   "pnl_pct": -9.13,
-   "r_multiple": -0.8,
-   "risk_usd": 16.4209,
-   "risk_pct": 10.0,
+   "pnl_usdt": -16.3619,
+   "fee": -1.7177628,
+   "r_multiple": -1.0,
    "opened_at": "2026-12-18T15:25:19+09:00",
+   "closed_at": "2026-12-18T18:06:15+09:00",
+   "equity_after": 133.7111,
    "thesis": "4H/1H/15m 핵심 수요 존(~0.7601, 15회 터치) + 15m 상승 추세선 합류 구간에서 0.7578 유동성 스윕 후 1H 핀바/리클레임(0.7622 마감) + 15m higher low 지지(0.7607) + 5m 하락 추세선 돌파(0.7628 마감) 확인. 스윕 저점 및 수요 존 하단 아래 0.7562 SL, 상단 핵심 S/R 0.7790 TP (순 손익비 2.05R)",
-   "source": "okx"
+   "win": false
   }
  ],
- "closed_trades": [],
  "spot": {
   "status": "live",
   "source": "OKX live (read-only)",
@@ -470,13 +473,13 @@ window.__DASHBOARD_DATA__ = {
    {
     "ccy": "ETH",
     "qty": 0.449371266,
-    "price": 1433.75,
+    "price": 1433.13,
     "accounts": [
      "trading"
     ],
-    "usd_value": 644.2861,
-    "chg24h_pct": 2.14,
-    "allocation_pct": 50.69
+    "usd_value": 644.0074,
+    "chg24h_pct": 2.01,
+    "allocation_pct": 50.68
    },
    {
     "ccy": "ZEC",
@@ -487,13 +490,13 @@ window.__DASHBOARD_DATA__ = {
     ],
     "usd_value": 626.8371,
     "chg24h_pct": -3.12,
-    "allocation_pct": 49.31
+    "allocation_pct": 49.32
    }
   ],
-  "total_usd": 1271.12,
+  "total_usd": 1270.84,
   "message": "",
   "excluded_stablecoins": {
-   "USDT": 19.609871
+   "USDT": 147.860554
   },
   "note": "현물 코인만 표시 (거래 계정 + 자금 계정). 선물 시드로 쓰는 USDT 등 스테이블코인은 제외."
  },
@@ -502,56 +505,56 @@ window.__DASHBOARD_DATA__ = {
    "symbol": "BTC",
    "name": "비트",
    "inst": "BTC-USDT-SWAP",
-   "price": 44653.3,
-   "chg24h_pct": -0.61,
+   "price": 44644.7,
+   "chg24h_pct": -0.75,
    "holding": false
   },
   {
    "symbol": "ETH",
    "name": "이더",
    "inst": "ETH-USDT-SWAP",
-   "price": 1433.0,
-   "chg24h_pct": 2.13,
+   "price": 1432.49,
+   "chg24h_pct": 2.0,
    "holding": false
   },
   {
    "symbol": "ZEC",
    "name": "지캐시",
    "inst": "ZEC-USDT-SWAP",
-   "price": 638.79,
-   "chg24h_pct": -3.05,
+   "price": 638.57,
+   "chg24h_pct": -3.15,
    "holding": false
   },
   {
    "symbol": "XRP",
    "name": "리플",
    "inst": "XRP-USDT-SWAP",
-   "price": 0.7568,
-   "chg24h_pct": 0.13,
-   "holding": true
+   "price": 0.7564,
+   "chg24h_pct": 0.01,
+   "holding": false
   },
   {
    "symbol": "DOGE",
    "name": "도지",
    "inst": "DOGE-USDT-SWAP",
-   "price": 0.04588,
-   "chg24h_pct": 0.75,
+   "price": 0.04586,
+   "chg24h_pct": 0.7,
    "holding": false
   },
   {
    "symbol": "SOL",
    "name": "솔라나",
    "inst": "SOL-USDT-SWAP",
-   "price": 55.34,
-   "chg24h_pct": -1.53,
+   "price": 55.37,
+   "chg24h_pct": -1.65,
    "holding": false
   },
   {
    "symbol": "SOXL",
    "name": "속슬",
    "inst": "SOXL-USDT-SWAP",
-   "price": 42.48,
-   "chg24h_pct": 9.18,
+   "price": 42.34,
+   "chg24h_pct": 8.01,
    "holding": false
   }
  ],
