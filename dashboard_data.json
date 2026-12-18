@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T15:18:20+09:00",
+ "generated_at": "2026-12-18T15:25:27+09:00",
  "timezone": "Asia/Seoul",
  "brand": "Chart master",
  "mode": "live",
@@ -8,12 +8,12 @@
  "round_id": 1,
  "futures": {
   "starting_seed": 164.222471,
-  "realized_equity": 164.2225,
-  "equity": 164.2225,
-  "unrealized_pnl": 0.0,
-  "cumulative_pnl_usdt": 0.0,
-  "cumulative_return_pct": 0.0,
-  "realized_return_pct": 0.0,
+  "realized_equity": 162.9076,
+  "equity": 162.229,
+  "unrealized_pnl": -0.6786,
+  "cumulative_pnl_usdt": -1.9935,
+  "cumulative_return_pct": -1.21,
+  "realized_return_pct": -0.8,
   "win_rate_pct": null,
   "wins": 0,
   "losses": 0,
@@ -25,13 +25,36 @@
     "label": "시드 시작"
    },
    {
-    "t": "2026-12-18T15:18:19+09:00",
-    "equity": 164.2225,
-    "label": "현재"
+    "t": "2026-12-18T15:25:27+09:00",
+    "equity": 162.229,
+    "label": "현재 (평가 포함)"
    }
   ]
  },
- "open_positions": [],
+ "open_positions": [
+  {
+   "inst": "XRP-USDT-SWAP",
+   "symbol": "XRP",
+   "side": "long",
+   "leverage": 12.0,
+   "entry": 0.7626,
+   "mark": 0.7623,
+   "sl": 0.7562,
+   "tp": 0.779,
+   "size_contracts": 22.62,
+   "coin_amount": 2262.0,
+   "margin_mode": "isolated",
+   "liq_price": 0.7023099447513811,
+   "pnl_usdt": -0.6786,
+   "pnl_pct": -0.47,
+   "r_multiple": -0.04,
+   "risk_usd": 16.4209,
+   "risk_pct": 10.0,
+   "opened_at": "2026-12-18T15:25:19+09:00",
+   "thesis": "4H/1H/15m 핵심 수요 존(~0.7601, 15회 터치) + 15m 상승 추세선 합류 구간에서 0.7578 유동성 스윕 후 1H 핀바/리클레임(0.7622 마감) + 15m higher low 지지(0.7607) + 5m 하락 추세선 돌파(0.7628 마감) 확인. 스윕 저점 및 수요 존 하단 아래 0.7562 SL, 상단 핵심 S/R 0.7790 TP (순 손익비 2.05R)",
+   "source": "okx"
+  }
+ ],
  "closed_trades": [],
  "spot": {
   "status": "live",
@@ -40,30 +63,30 @@
    {
     "ccy": "ETH",
     "qty": 0.449371266,
-    "price": 1437.15,
+    "price": 1434.65,
     "accounts": [
      "trading"
     ],
-    "usd_value": 645.8139,
-    "chg24h_pct": 2.41,
+    "usd_value": 644.6905,
+    "chg24h_pct": 2.06,
     "allocation_pct": 50.38
    },
    {
     "ccy": "ZEC",
     "qty": 0.98101172,
-    "price": 648.3,
+    "price": 647.28,
     "accounts": [
      "trading"
     ],
-    "usd_value": 635.9899,
-    "chg24h_pct": -1.56,
+    "usd_value": 634.9893,
+    "chg24h_pct": -2.99,
     "allocation_pct": 49.62
    }
   ],
-  "total_usd": 1281.8,
+  "total_usd": 1279.68,
   "message": "",
   "excluded_stablecoins": {
-   "USDT": 164.222471
+   "USDT": 19.609871
   },
   "note": "현물 코인만 표시 (거래 계정 + 자금 계정). 선물 시드로 쓰는 USDT 등 스테이블코인은 제외."
  },
@@ -72,56 +95,56 @@
    "symbol": "BTC",
    "name": "비트",
    "inst": "BTC-USDT-SWAP",
-   "price": 45022.4,
-   "chg24h_pct": -0.02,
+   "price": 44976.5,
+   "chg24h_pct": -0.22,
    "holding": false
   },
   {
    "symbol": "ETH",
    "name": "이더",
    "inst": "ETH-USDT-SWAP",
-   "price": 1436.09,
-   "chg24h_pct": 2.38,
+   "price": 1433.82,
+   "chg24h_pct": 2.03,
    "holding": false
   },
   {
    "symbol": "ZEC",
    "name": "지캐시",
    "inst": "ZEC-USDT-SWAP",
-   "price": 648.12,
-   "chg24h_pct": -1.56,
+   "price": 647.1,
+   "chg24h_pct": -3.01,
    "holding": false
   },
   {
    "symbol": "XRP",
    "name": "리플",
    "inst": "XRP-USDT-SWAP",
-   "price": 0.7631,
-   "chg24h_pct": 1.81,
-   "holding": false
+   "price": 0.7625,
+   "chg24h_pct": 1.56,
+   "holding": true
   },
   {
    "symbol": "DOGE",
    "name": "도지",
    "inst": "DOGE-USDT-SWAP",
-   "price": 0.04592,
-   "chg24h_pct": 1.59,
+   "price": 0.04585,
+   "chg24h_pct": 1.33,
    "holding": false
   },
   {
    "symbol": "SOL",
    "name": "솔라나",
    "inst": "SOL-USDT-SWAP",
-   "price": 55.78,
-   "chg24h_pct": 0.14,
+   "price": 55.8,
+   "chg24h_pct": -0.02,
    "holding": false
   },
   {
    "symbol": "SOXL",
    "name": "속슬",
    "inst": "SOXL-USDT-SWAP",
-   "price": 41.09,
-   "chg24h_pct": 6.45,
+   "price": 41.19,
+   "chg24h_pct": 6.41,
    "holding": false
   }
  ],
