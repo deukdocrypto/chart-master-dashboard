@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T15:25:27+09:00",
+ "generated_at": "2026-12-18T16:06:09+09:00",
  "timezone": "Asia/Seoul",
  "brand": "Chart master",
  "mode": "live",
@@ -8,12 +8,12 @@
  "round_id": 1,
  "futures": {
   "starting_seed": 164.222471,
-  "realized_equity": 162.9076,
-  "equity": 162.229,
-  "unrealized_pnl": -0.6786,
-  "cumulative_pnl_usdt": -1.9935,
-  "cumulative_return_pct": -1.21,
-  "realized_return_pct": -0.8,
+  "realized_equity": 164.0386,
+  "equity": 164.7172,
+  "unrealized_pnl": 0.6786,
+  "cumulative_pnl_usdt": 0.4947,
+  "cumulative_return_pct": 0.3,
+  "realized_return_pct": -0.11,
   "win_rate_pct": null,
   "wins": 0,
   "losses": 0,
@@ -25,8 +25,8 @@
     "label": "시드 시작"
    },
    {
-    "t": "2026-12-18T15:25:27+09:00",
-    "equity": 162.229,
+    "t": "2026-12-18T16:06:08+09:00",
+    "equity": 164.7172,
     "label": "현재 (평가 포함)"
    }
   ]
@@ -38,16 +38,16 @@
    "side": "long",
    "leverage": 12.0,
    "entry": 0.7626,
-   "mark": 0.7623,
+   "mark": 0.7629,
    "sl": 0.7562,
    "tp": 0.779,
    "size_contracts": 22.62,
    "coin_amount": 2262.0,
    "margin_mode": "isolated",
    "liq_price": 0.7023099447513811,
-   "pnl_usdt": -0.6786,
-   "pnl_pct": -0.47,
-   "r_multiple": -0.04,
+   "pnl_usdt": 0.6786,
+   "pnl_pct": 0.47,
+   "r_multiple": 0.04,
    "risk_usd": 16.4209,
    "risk_pct": 10.0,
    "opened_at": "2026-12-18T15:25:19+09:00",
@@ -63,27 +63,27 @@
    {
     "ccy": "ETH",
     "qty": 0.449371266,
-    "price": 1434.65,
+    "price": 1431.39,
     "accounts": [
      "trading"
     ],
-    "usd_value": 644.6905,
-    "chg24h_pct": 2.06,
-    "allocation_pct": 50.38
+    "usd_value": 643.2255,
+    "chg24h_pct": 1.74,
+    "allocation_pct": 50.36
    },
    {
     "ccy": "ZEC",
     "qty": 0.98101172,
-    "price": 647.28,
+    "price": 646.22,
     "accounts": [
      "trading"
     ],
-    "usd_value": 634.9893,
-    "chg24h_pct": -2.99,
-    "allocation_pct": 49.62
+    "usd_value": 633.9494,
+    "chg24h_pct": -2.25,
+    "allocation_pct": 49.64
    }
   ],
-  "total_usd": 1279.68,
+  "total_usd": 1277.17,
   "message": "",
   "excluded_stablecoins": {
    "USDT": 19.609871
@@ -95,56 +95,56 @@
    "symbol": "BTC",
    "name": "비트",
    "inst": "BTC-USDT-SWAP",
-   "price": 44976.5,
-   "chg24h_pct": -0.22,
+   "price": 44839.6,
+   "chg24h_pct": -0.63,
    "holding": false
   },
   {
    "symbol": "ETH",
    "name": "이더",
    "inst": "ETH-USDT-SWAP",
-   "price": 1433.82,
-   "chg24h_pct": 2.03,
+   "price": 1430.57,
+   "chg24h_pct": 1.73,
    "holding": false
   },
   {
    "symbol": "ZEC",
    "name": "지캐시",
    "inst": "ZEC-USDT-SWAP",
-   "price": 647.1,
-   "chg24h_pct": -3.01,
+   "price": 645.97,
+   "chg24h_pct": -2.24,
    "holding": false
   },
   {
    "symbol": "XRP",
    "name": "리플",
    "inst": "XRP-USDT-SWAP",
-   "price": 0.7625,
-   "chg24h_pct": 1.56,
+   "price": 0.763,
+   "chg24h_pct": 1.01,
    "holding": true
   },
   {
    "symbol": "DOGE",
    "name": "도지",
    "inst": "DOGE-USDT-SWAP",
-   "price": 0.04585,
-   "chg24h_pct": 1.33,
+   "price": 0.04593,
+   "chg24h_pct": 0.88,
    "holding": false
   },
   {
    "symbol": "SOL",
    "name": "솔라나",
    "inst": "SOL-USDT-SWAP",
-   "price": 55.8,
-   "chg24h_pct": -0.02,
+   "price": 55.7,
+   "chg24h_pct": -0.55,
    "holding": false
   },
   {
    "symbol": "SOXL",
    "name": "속슬",
    "inst": "SOXL-USDT-SWAP",
-   "price": 41.19,
-   "chg24h_pct": 6.41,
+   "price": 41.27,
+   "chg24h_pct": 7.56,
    "holding": false
   }
  ],
