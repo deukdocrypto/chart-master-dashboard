@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T08:09:45+09:00",
+ "generated_at": "2026-12-19T09:04:44+09:00",
  "timezone": "Asia/Seoul",
  "brand": "Chart master",
  "mode": "live",
@@ -35,7 +35,7 @@
     "label": "ZEC 숏 청산"
    },
    {
-    "t": "2026-12-19T08:09:45+09:00",
+    "t": "2026-12-19T09:04:43+09:00",
     "equity": 133.0638,
     "label": "현재"
    }
@@ -91,27 +91,27 @@
    {
     "ccy": "ETH",
     "qty": 0.449371266,
-    "price": 1518.34,
+    "price": 1520.08,
     "accounts": [
      "trading"
     ],
-    "usd_value": 682.2984,
-    "chg24h_pct": 3.44,
-    "allocation_pct": 50.8
+    "usd_value": 683.0803,
+    "chg24h_pct": 4.78,
+    "allocation_pct": 50.75
    },
    {
     "ccy": "ZEC",
     "qty": 0.98101172,
-    "price": 673.59,
+    "price": 675.61,
     "accounts": [
      "trading"
     ],
-    "usd_value": 660.7997,
-    "chg24h_pct": 0.94,
-    "allocation_pct": 49.2
+    "usd_value": 662.7813,
+    "chg24h_pct": 2.28,
+    "allocation_pct": 49.25
    }
   ],
-  "total_usd": 1343.1,
+  "total_usd": 1345.86,
   "message": "",
   "excluded_stablecoins": {
    "USDT": 133.063822
@@ -123,56 +123,56 @@
    "symbol": "BTC",
    "name": "비트",
    "inst": "BTC-USDT-SWAP",
-   "price": 45720.0,
-   "chg24h_pct": 0.38,
+   "price": 45815.0,
+   "chg24h_pct": 1.58,
    "holding": false
   },
   {
    "symbol": "ETH",
    "name": "이더",
    "inst": "ETH-USDT-SWAP",
-   "price": 1517.77,
-   "chg24h_pct": 3.45,
+   "price": 1519.26,
+   "chg24h_pct": 4.78,
    "holding": false
   },
   {
    "symbol": "ZEC",
    "name": "지캐시",
    "inst": "ZEC-USDT-SWAP",
-   "price": 673.94,
-   "chg24h_pct": 1.02,
+   "price": 675.33,
+   "chg24h_pct": 2.27,
    "holding": false
   },
   {
    "symbol": "XRP",
    "name": "리플",
    "inst": "XRP-USDT-SWAP",
-   "price": 0.7701,
-   "chg24h_pct": -0.44,
+   "price": 0.7722,
+   "chg24h_pct": 0.61,
    "holding": false
   },
   {
    "symbol": "DOGE",
    "name": "도지",
    "inst": "DOGE-USDT-SWAP",
-   "price": 0.04781,
-   "chg24h_pct": 2.77,
+   "price": 0.04805,
+   "chg24h_pct": 4.59,
    "holding": false
   },
   {
    "symbol": "SOL",
    "name": "솔라나",
    "inst": "SOL-USDT-SWAP",
-   "price": 57.61,
-   "chg24h_pct": 0.84,
+   "price": 57.93,
+   "chg24h_pct": 2.66,
    "holding": false
   },
   {
    "symbol": "SOXL",
    "name": "속슬",
    "inst": "SOXL-USDT-SWAP",
-   "price": 45.37,
-   "chg24h_pct": 8.41,
+   "price": 45.34,
+   "chg24h_pct": 9.68,
    "holding": false
   }
  ],
